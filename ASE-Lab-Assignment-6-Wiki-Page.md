@@ -8,6 +8,7 @@ The Treasure hunt game is designed for the google cardboard. There will be a cub
 ![image1](https://github.com/SaiMohith/Google-Cardboard-and-Wear-Application/blob/master/Documentation/Treasure%20Hunt%20Screenshots/1.png)
 ![image2](https://github.com/SaiMohith/Google-Cardboard-and-Wear-Application/blob/master/Documentation/Treasure%20Hunt%20Screenshots/2.png)
 ![image3](https://github.com/SaiMohith/Google-Cardboard-and-Wear-Application/blob/master/Documentation/Treasure%20Hunt%20Screenshots/3.png)
+![wireframe](https://github.com/SaiMohith/Google-Cardboard-and-Wear-Application/blob/master/Documentation/Treasure%20Hunt%20Screenshots/wirefram%20treasure%20hunt.PNG)
 
 ***MapApplication:***
 
@@ -17,7 +18,7 @@ This application is a basic maps application which is designed for the google we
 ![image2](https://github.com/SaiMohith/Google-Cardboard-and-Wear-Application/blob/master/Documentation/Map%20Application%20Screenshots/2.png)
 ![image3](https://github.com/SaiMohith/Google-Cardboard-and-Wear-Application/blob/master/Documentation/Map%20Application%20Screenshots/3.png)
 ![image4](https://github.com/SaiMohith/Google-Cardboard-and-Wear-Application/blob/master/Documentation/Map%20Application%20Screenshots/4.png)
-
+![wireframe](https://github.com/SaiMohith/Google-Cardboard-and-Wear-Application/blob/master/Documentation/Map%20Application%20Screenshots/wireframe%20maps.PNG)
 
 
 
